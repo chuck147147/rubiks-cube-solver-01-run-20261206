@@ -574,7 +574,7 @@ initTables();
 for (const id of readdirSync(INPUT).sort()) {
   const cube = Cube.fromFacelets(readFileSync(join(INPUT, id, 'cube.txt'), 'utf8').trim());
   if (cube === null) throw new Error(`Invalid cube in ${id}`);
-  const result = solve(cube, { maxLength: 22, nodes: 1200000, first: false });
+  const result = solve(cube, { maxLength: 22, nodes: 8000000, first: false });
   mkdirSync(join(OUTPUT, id), { recursive: true });
   writeFileSync(join(OUTPUT, id, 'solution.txt'), (result.moves ?? []).map(moveName).join(' ') + '\n');
 }
