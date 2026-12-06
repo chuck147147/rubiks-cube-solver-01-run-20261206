@@ -186,8 +186,6 @@ export function parseMoves(text) {
 //   solve(cube, {maxLength, nodes, first})           {moves, nodes}: the shortest solution it found within maxLength
 //                                                    moves and `nodes` search nodes; with `first`, the first one
 
-import { BASIC, Cube } from './cube.mjs';
-
 // ---------------------------------------------------------------- coordinates (cubejs's Include)
 
 const Cnk = (n, k) => {
